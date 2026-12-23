@@ -29,7 +29,7 @@ const experiences = {
     stack: ["Next.js", "React", "TypeScript", "Fastify", "MongoDB", "Zod", "Vitest", "Playwright"],
   },
   "solar-transit": {
-    period: { start: "2023-05" },
+    period: { start: "2023-05", end: "2026-12" },
     stack: [
       "Laravel",
       "Livewire",
@@ -76,14 +76,14 @@ const projects = {
     url: "https://pvgis.com",
     image: "/images/projects/pvgis.webp",
     status: "live",
-    period: { start: "2023-05" },
+    period: { start: "2023-05", end: "2026-12" },
     stack: [],
   },
   "solar-rent": {
     url: "https://solar-rent.mu",
     image: "/images/projects/solar-rent.webp",
     status: "live",
-    period: { start: "2023-05" },
+    period: { start: "2023-05", end: "2026-12" },
     stack: [],
   },
   "solar-advisor": {
@@ -93,7 +93,7 @@ const projects = {
   },
   sfer: {
     status: "internal",
-    period: { start: "2023-05" },
+    period: { start: "2023-05", end: "2026-12" },
     stack: [],
   },
   "pyxis-site": {
